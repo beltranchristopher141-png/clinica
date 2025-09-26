@@ -1,0 +1,529 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Veterinaria Amigo Fiel</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <!-- HEADER -->
+  <!-- Menú superior con accesos rápidos -->
+  <div class="top-bar">
+    <div class="top-links">
+      <a href="#">Ayuda</a>
+      <a href="#">Mi Cuenta</a>
+      <a href="#">Ofertas</a>
+      <a href="#">Soporte</a>
+    </div>
+
+  </div>
+  <header class="header">
+    <div class="logo-container">
+      <a href="#" class="logo">
+        <img src="imagen/logotipo.jpg" alt="Logo">
+        <h2 id="siteName">Clínica Veterinaria <br> Mis Patas</h2>
+      </a>
+    </div>
+
+    <!-- Barra de búsqueda -->
+<div class="search-wrap" role="search">
+  <input id="searchInput" type="text"
+         placeholder="Buscar..."
+         aria-label="Buscar"/>
+  <button id="searchBtn" type="button">Buscar</button>
+</div>
+<!-- Resultados rápidos (opcional) -->
+<div id="searchResults" class="search-results"></div>
+  </header>
+
+
+    <!-- Botón hamburguesa -->
+<button class="menu-toggle" id="menu-toggle">☰</button>
+
+<!-- Barra de navegación con submenú -->
+<nav class="navbar" id="navbar">
+  <a data-section="inicio" class="active">Inicio</a>
+  <div class="submenu">
+    <a class="submenu-btn">Servicios ▾</a>
+    <div class="submenu-content">
+      <a data-section="servicios">Todos</a>
+      <a data-section="servicios-perros">Perros</a>
+      <a data-section="servicios-gatos">Gatos</a>
+      <a data-section="servicios-beneficios">Beneficios</a>
+    </div>
+  </div>
+  <a data-section="galeria">Galería</a>
+  <a data-section="productos">Productos</a>
+  <a data-section="promociones">Promociones</a>
+  <a data-section="consejos">Consejos</a>
+  <a data-section="contacto">Contacto</a>
+  <a data-section="citas">Citas</a>
+  <a data-section="Publicaciones">Publicaciones</a>
+</nav>
+  <!-- INICIO -->
+  <section id="inicio" class="active">
+    <h2>Bienvenidos a Veterinaria Amigo Fiel 🐶</h2>
+    <p>Tu mascota merece el mejor cuidado, con amor y profesionalismo.</p>
+    <!-- Historia y imagen al lado -->
+    <!-- Historia y imagen al lado -->
+    <div class="story-container">
+        <div class="story-text">
+          <h3>La historia de nuestra Veterinaria</h3>
+          <p>
+            En <strong>Clínica Veterinaria Mis Patas</strong> nacimos con el objetivo de brindar una atención de calidad a tus mascotas. Sabemos lo importante que es para ti el bienestar de tus animales, por eso nuestro equipo de profesionales se dedica a ofrecer un servicio cercano, amable y altamente capacitado, en un ambiente cálido y confiable.
+          </p>
+          <p>
+            Comenzamos con un pequeño equipo de veterinarios apasionados por la salud animal, y con el tiempo nos hemos expandido para ofrecer una amplia gama de servicios: desde consultas generales, hasta emergencias, cirugía y cuidado especializado. Gracias a nuestra dedicación, hoy somos reconocidos como uno de los centros veterinarios más confiables de la ciudad.
+          </p>
+          <p>
+            Nuestra misión es asegurarnos de que cada animal que pasa por nuestras puertas reciba el mejor tratamiento posible. Creemos en el cuidado preventivo, pero también estamos siempre listos para actuar rápidamente cuando se trata de una emergencia. ¡Tu mascota es parte de nuestra familia!
+          </p>
+        <!-- Imagen al lado -->
+        <div class="story-image">
+          <img src="imagen/imagen 5.jpg" alt="Imagen de Veterinaria AnimalCare">
+        </div>
+      </div>
+    </div>
+    <br><br><br>
+    <h2>Tratados con mucho amor</h2>
+    <!-- Carrusel de imágenes -->
+    <div class="carousel-container">
+      <div class="carousel-slider" id="slider">
+        <div class="slide">
+          <img src="imagen/imagen24.jpg" alt="Mascota feliz">
+          <div class="caption">¡Cuidamos la salud de tu mejor amigo!</div>
+        </div>
+        <div class="slide">
+          <img src="imagen/imagen 6.jpg" alt="Veterinario con perro">
+          <div class="caption">Profesionales al cuidado de tu mascota</div>
+        </div>
+        <div class="slide">
+          <img src="imagen/imagen 7.jpg" alt="Consulta veterinaria">
+          <div class="caption">Consultas, vacunas y mucho más</div>
+        </div>
+        <!-- Imagen adicional 1 -->
+        <div class="slide">
+          <img src="imagen/imagen 1.jpg" alt="Gato feliz">
+          <div class="caption">También cuidamos a tus gatitos</div>
+        </div>
+        <!-- Imagen adicional 2 -->
+        <div class="slide">
+          <img src="imagen/imagen11.jpg" alt="Equipo veterinario">
+          <div class="caption">Conoce a nuestro equipo profesional</div>
+        </div>
+      </div>
+    
+      <!-- Puntos de navegación actualizados a 5 -->
+      <div class="carousel-dots-container">
+        <span class="carousel-dot active"></span>
+        <span class="carousel-dot"></span>
+        <span class="carousel-dot"></span>
+        <span class="carousel-dot"></span>
+        <span class="carousel-dot"></span>
+      </div>
+    </div>
+    <br>
+    <div class="titulo-container">
+      <h2>Los animales que atenderemos</h2>
+    </div>
+  </div>
+    <div class="grid">
+      <div class="gallery-card"><img src="imagen/imagen 1.jpg"></div>
+      <div class="gallery-card"><img src="imagen/imagen13.jpg"></div>
+      <div class="gallery-card"><img src="imagen/imagen 3.jpg"></div>
+      <div class="gallery-card"><img src="imagen/imagen17.jpg"></div>
+      <div class="gallery-card"><img src="imagen/imagen18.jpg"></div>
+      <div class="gallery-card"><img src="imagen/imagen 6.jpg"></div>
+      <div class="gallery-card"><img src="imagen/imagen21.jpg"></div>
+      <div class="gallery-card"><img src="imagen/imagen23.jpg"></div>
+      <div class="gallery-card"><img src="imagen/imagen24.jpg"></div>
+      <div class="gallery-card"><img src="imagen/imagen25.jpg"></div>
+    </div>
+  </section>
+
+  <!-- SERVICIOS -->
+<section id="servicios">
+  <h2>Servicios</h2>
+  <div class="grid">
+    <div class="service-card">
+      <img src="imagen/consulta general.jpg" alt="Consultas generales">
+      🐶 Consultas generales
+    </div>
+    <div class="service-card">
+      <img src="imagen/vacuna.jpg" alt="Vacunación">
+      💉 Vacunación
+    </div>
+    <div class="service-card">
+      <img src="imagen/ciruga.jpg" alt="Cirugías">
+      ⚕ Cirugías
+    </div>
+    <div class="service-card">
+      <img src="imagen/dental.jpg" alt="Limpieza dental">
+      🦷 Limpieza dental
+    </div>
+    <div class="service-card">
+      <img src="https://via.placeholder.com/100?text=Estetica" alt="Estética canina y felina">
+      ✂ Estética canina y felina
+    </div>
+  </div>
+</section>
+
+<!-- SERVICIOS PERROS -->
+<section id="servicios-perros">
+  <h2>Servicios para Perros 🐶</h2>
+  <div class="grid">
+    <div class="service-card">
+      <img src="https://via.placeholder.com/100?text=Baño" alt="Baño y peluquería">
+      Baño y peluquería
+    </div>
+    <div class="service-card">
+      <img src="https://via.placeholder.com/100?text=Vacuna+Perros" alt="Vacunación canina">
+      Vacunación canina
+    </div>
+    <div class="service-card">
+      <img src="https://via.placeholder.com/100?text=Consulta+Perros" alt="Consulta general">
+      Consulta general
+    </div>
+    <div class="service-card">
+      <img src="https://via.placeholder.com/100?text=Cirugia+Perros" alt="Cirugía especializada">
+      Cirugía especializada
+    </div>
+    <div class="service-card">
+      <img src="https://via.placeholder.com/100?text=Entrenamiento" alt="Entrenamiento básico">
+      Entrenamiento básico
+    </div>
+  </div>
+</section>
+
+<!-- SERVICIOS GATOS -->
+<section id="servicios-gatos">
+  <h2>Servicios para Gatos 🐱</h2>
+  <div class="grid">
+    <div class="service-card">
+      <img src="https://via.placeholder.com/100?text=Dental+Gatos" alt="Limpieza dental felina">
+      Limpieza dental felina
+    </div>
+    <div class="service-card">
+      <img src="https://via.placeholder.com/100?text=Vacuna+Gatos" alt="Vacunación felina">
+      Vacunación felina
+    </div>
+    <div class="service-card">
+      <img src="https://via.placeholder.com/100?text=Consulta+Gatos" alt="Consulta especializada">
+      Consulta especializada
+    </div>
+    <div class="service-card">
+      <img src="https://via.placeholder.com/100?text=Grooming" alt="Corte de uñas y grooming">
+      Corte de uñas y grooming
+    </div>
+    <div class="service-card">
+      <img src="https://via.placeholder.com/100?text=Desparasitacion" alt="Desparasitación">
+      Desparasitación
+    </div>
+  </div>
+</section>
+
+<!-- BENEFICIOS -->
+<section id="servicios-beneficios">
+  <h2>Beneficios del Cuidado de un Animal 🐾</h2>
+  <div class="grid">
+    <div class="benefit-card">
+      <img src="https://via.placeholder.com/100?text=Salud" alt="Mejora la salud emocional">
+      Mejora la salud emocional
+    </div>
+    <div class="benefit-card">
+      <img src="https://via.placeholder.com/100?text=Responsabilidad" alt="Fomenta la responsabilidad">
+      Fomenta la responsabilidad
+    </div>
+    <div class="benefit-card">
+      <img src="https://via.placeholder.com/100?text=Antiestres" alt="Reduce el estrés y la ansiedad">
+      Reduce el estrés y la ansiedad
+    </div>
+    <div class="benefit-card">
+      <img src="https://via.placeholder.com/100?text=Actividad" alt="Promueve la actividad física">
+      Promueve la actividad física
+    </div>
+    <div class="benefit-card">
+      <img src="https://via.placeholder.com/100?text=Vinculo" alt="Fortalece el vínculo afectivo">
+      Fortalece el vínculo afectivo
+    </div>
+  </div>
+</section>
+
+  <!-- GALERÍA -->
+  <section id="galeria">
+    <h2>Mascotas Atendidas</h2>
+    <div class="grid">
+      <div class="gallery-card"><img src="imagen/imagen 1.jpg"></div>
+      <div class="gallery-card"><img src="imagen/imagen12.jpg"></div>
+      <div class="gallery-card"><img src="imagen/imagen 3.jpg"></div>
+      <div class="gallery-card"><img src="imagen/imagen 4.jpg"></div>
+      <div class="gallery-card"><img src="imagen/imagen 5.jpg"></div>
+      <div class="gallery-card"><img src="imagen/imagen 6.jpg"></div>
+      <div class="gallery-card"><img src="imagen/imagen10.jpg"></div>
+      <div class="gallery-card"><img src="imagen/imagen11.jpg"></div>
+    </div>
+  </section>
+
+  <!-- CONSEJOS -->
+  <section id="consejos">
+    <h2>Consejos para el Cuidado Animal</h2>
+    <div class="grid">
+      <div class="tip-card">
+        <img src="https://via.placeholder.com/100?text=Comida" alt="Alimentación balanceada">
+        <p>🐾 Alimentación balanceada</p>
+      </div>
+      <div class="tip-card">
+        <img src="https://via.placeholder.com/100?text=Paseo" alt="Paseos diarios">
+        <p>🚶 Paseos diarios</p>
+      </div>
+      <div class="tip-card">
+        <img src="https://via.placeholder.com/100?text=Veterinario" alt="Revisiones periódicas">
+        <p>🩺 Revisiones periódicas</p>
+      </div>
+      <div class="tip-card">
+        <img src="https://via.placeholder.com/100?text=Agua" alt="Hidratación constante">
+        <p>💧 Hidratación constante</p>
+      </div>
+      <div class="tip-card">
+        <img src="https://via.placeholder.com/100?text=Juego" alt="Juego y actividad física">
+        <p>🎾 Juego y actividad física</p>
+      </div>
+    </div>
+  </section>
+  <!-- NUEVA SECCIÓN: CATÁLOGO DE PRODUCTOS -->
+<section id="productos">
+  <h2>Catálogo de Productos</h2>
+  
+  <!-- Buscador -->
+  <div class="search-container">
+    <input type="text" id="product-search" placeholder="Buscar productos..." onkeyup="searchProducts()">
+  </div>
+
+  <div class="catalog-grid">
+    <div class="catalog-card" data-name="Collar Ajustable" data-description="Resistente y cómodo para tu mascota.">
+      <img src="https://via.placeholder.com/250x180?text=Collar+Perro" alt="Collar">
+      <h3>Collar Ajustable</h3>
+      <p>Resistente y cómodo para tu mascota.</p>
+      <button class="btn-comprar">Comprar</button>
+    </div>
+    <div class="catalog-card" data-name="Alimento Premium Gato" data-description="Nutrición completa y balanceada.">
+      <img src="https://via.placeholder.com/250x180?text=Alimento+Gato" alt="Alimento">
+      <h3>Alimento Premium Gato</h3>
+      <p>Nutrición completa y balanceada.</p>
+      <button class="btn-comprar">Comprar</button>
+    </div>
+    <div class="catalog-card" data-name="Juguete Mordedor" data-description="Ideal para dientes sanos y diversión.">
+      <img src="https://via.placeholder.com/250x180?text=Juguete+Perro" alt="Juguete">
+      <h3>Juguete Mordedor</h3>
+      <p>Ideal para dientes sanos y diversión.</p>
+      <button class="btn-comprar">Comprar</button>
+    </div>
+  <div class="catalog-card" data-name="Alimento Premium Gato" data-description="Nutrición completa y balanceada.">
+    <img src="https://via.placeholder.com/250x180?text=Alimento+Gato" alt="Alimento">
+    <h3>Alimento Premium Gato</h3>
+    <p>Nutrición completa y balanceada.</p>
+    <button class="btn-comprar">Comprar</button>
+  </div>
+  <div class="catalog-card" data-name="Alimento Premium Gato" data-description="Nutrición completa y balanceada.">
+    <img src="https://via.placeholder.com/250x180?text=Alimento+Gato" alt="Alimento">
+    <h3>Alimento Premium Gato</h3>
+    <p>Nutrición completa y balanceada.</p>
+    <button class="btn-comprar">Comprar</button>
+  </div>
+  <div class="catalog-card" data-name="Alimento Premium Gato" data-description="Nutrición completa y balanceada.">
+    <img src="https://via.placeholder.com/250x180?text=Alimento+Gato" alt="Alimento">
+    <h3>Alimento Premium Gato</h3>
+    <p>Nutrición completa y balanceada.</p>
+    <button class="btn-comprar">Comprar</button>
+  </div>
+</section>
+  <!-- NUEVA SECCIÓN: PROMOCIONES -->
+<section id="promociones">
+  <h2>Promociones Especiales</h2>
+  
+  <!-- Buscador específico para promociones -->
+  <div class="search-container">
+    <input type="text" id="promo-search" placeholder="Buscar promociones..." onkeyup="searchPromotions()">
+  </div>
+
+  <div class="catalog-grid">
+    <div class="promo-card" data-name="2x1 en Baño Canino" data-description="Trae dos mascotas y paga solo uno.">
+      <img src="https://via.placeholder.com/250x180?text=2x1+Baño" alt="Promo 1">
+      <h3>2x1 en Baño Canino</h3>
+      <p>Trae dos mascotas y paga solo uno.</p>
+      <button class="btn-promo">Aprovechar</button>
+    </div>
+    <div class="promo-card" data-name="Descuento en Vacunación" data-description="20% de descuento en paquete anual.">
+      <img src="https://via.placeholder.com/250x180?text=Descuento+Vacunas" alt="Promo 2">
+      <h3>Descuento en Vacunación</h3>
+      <p>20% de descuento en paquete anual.</p>
+      <button class="btn-promo">Aprovechar</button>
+    </div>
+  </div>
+</section>
+  <!-- CONTACTO -->
+  <section id="contacto">
+    <div class="contact-card">
+        <h2>Contacto 🐾</h2>
+        <p><i class="fa-solid fa-map-location-dot"></i> San Salvador, El Salvador</p>
+        <p><i class="fa-solid fa-phone"></i> +503 2222-3333</p>
+        <p><i class="fa-solid fa-envelope"></i> contacto@ClínicaMisPatas.com</p>
+    </div>
+    <h2>Nuestra Ubicacion</h2>
+    <iframe src="https://maps.google.com/maps?q=San%20Salvador&t=&z=13&ie=UTF8&iwloc=&output=embed"
+      width="100%" height="300" style="border:0;" allowfullscreen="" loading="lazy"></iframe>
+  </section>
+
+  <!-- CITAS -->
+<section id="citas">
+  <div class="cita-card">
+    <h2>Solicita tu Cita</h2>
+    <form id="formCita">
+      <input type="text" placeholder="Tu nombre" required>
+      <input type="text" placeholder="Teléfono" required>
+      <input type="date" required>
+      <textarea placeholder="Motivo de la cita" required></textarea>
+      <button type="submit">Enviar</button>
+    </form>
+    <p id="msgCita"></p>
+  </div>
+<h2>Tu Asesora Virtual</h2>
+  <!-- Botón flotante -->
+  <button id="chat-btn">💬</button>
+
+  <!-- Ventana del chat -->
+  <div id="chat-box">
+    <div id="chat-header">Asesora Virtual</div>
+    <div id="chat-messages"></div>
+    <div id="chat-input">
+      <input type="text" id="user-input" placeholder="Escribe tu mensaje...">
+      <button id="send-btn">➤</button>
+    </div>
+  </div>
+</section>
+
+<!-- BLOQUE DE PUBLICACIONES, ALIADOS Y ES DE INTERÉS -->
+<section id="Publicaciones">
+  <!-- Publicaciones -->
+  <div class="bloque-card">
+    <h2>Publicaciones</h2>
+    <div class="grid">
+      <article class="item">
+        <h3>Título de Publicación</h3>
+        <p>Un resumen breve de la publicación que sea de utilidad al usuario.</p>
+        <a href="#">Leer más</a>
+      </article>
+      <article class="item">
+        <h3>Título de Publicación</h3>
+        <p>Otro ejemplo de publicación destacada con enlace.</p>
+        <a href="#">Leer más</a>
+      </article>
+    </div>
+  </div>
+
+  <!-- Aliados -->
+  <div class="bloque-card">
+    <h2>Aliados</h2>
+    <div class="carrusel">
+      <div class="carrusel-contenedor">
+        <div class="aliado">
+          <img src="https://via.placeholder.com/100x50" alt="Logo aliado">
+          <p>Aliado 1</p>
+        </div>
+        <div class="aliado">
+          <img src="https://via.placeholder.com/100x50" alt="Logo aliado">
+          <p>Aliado 2</p>
+        </div>
+        <div class="aliado">
+          <img src="https://via.placeholder.com/100x50" alt="Logo aliado">
+          <p>Aliado 3</p>
+        </div>
+        <div class="aliado">
+          <img src="https://via.placeholder.com/100x50" alt="Logo aliado">
+          <p>Aliado 4</p>
+        </div>
+      </div>
+    </div>
+  </div>
+  <!-- Es de interés -->
+  <div class="bloque-card">
+    <h2>Es de interés</h2>
+    <ul class="interes-lista">
+      <li><a href="#">Tema 1: Información importante</a></li>
+      <li><a href="#">Tema 2: Recurso de utilidad</a></li>
+      <li><a href="#">Tema 3: Enlace externo recomendado</a></li>
+    </ul>
+  </div>
+</section>
+<!-- Secciones del contenido -->
+<section id="eventos">
+  <h2>Eventos</h2>
+  <p>Próximos eventos relacionados con mascotas, jornadas de vacunación, ferias de adopción, y más.</p>
+</section>
+
+<section id="noticias">
+  <h2>Noticias</h2>
+  <p>Entérate de las últimas novedades del mundo veterinario, descubrimientos y legislación animal.</p>
+</section>
+
+<section id="convocatorias">
+  <h2>Convocatorias</h2>
+  <p>Abiertas las inscripciones para voluntariados, capacitaciones, y plazas de trabajo en AnimalCare.</p>
+</section>
+
+<section id="datos">
+  <h2>Datos</h2>
+  <p>Dirección, teléfonos, horarios de atención, servicios disponibles y contacto directo.</p>
+</section>
+
+<h2>Para mas informacion:</h2>
+<footer>
+  <div class="footer-container">
+    <!-- Información de contacto y registro -->
+    <div class="contact-info">
+      <h3>Información de Contacto</h3>
+      <p><strong>Correo:</strong> info@tuveterinaria.com</p>
+      <p><strong>Dirección:</strong> Calle Ficticia 123, Ciudad, País</p>
+      <p><strong>Teléfono:</strong> +123 456 7890</p>
+      <p><strong>Registro Ministerio de Educación:</strong> 12345-6789</p>
+    </div>
+
+    <!-- Enlaces de redes sociales -->
+    <div class="social-links">
+      <h3>Redes Sociales</h3>
+      <a href="https://www.whatsapp.com" target="_blank">
+        <img src="https://upload.wikimedia.org/wikipedia/commons/a/a5/WhatsApp_Logo.svg" alt="WhatsApp">
+      </a>
+      <a href="https://www.facebook.com" target="_blank">
+        <img src="https://upload.wikimedia.org/wikipedia/commons/5/51/Facebook_f_logo_%282019%29.svg" alt="Facebook">
+      </a>
+      <a href="https://www.instagram.com" target="_blank">
+        <img src="https://upload.wikimedia.org/wikipedia/commons/9/95/Instagram_logo_2022.svg" alt="Instagram">
+      </a>
+      <a href="https://www.tiktok.com" target="_blank">
+        <img src="https://upload.wikimedia.org/wikipedia/commons/e/ec/TikTok_logo_2021.svg" alt="Tiktok">
+      </a>
+    </div>
+
+    <!-- Links de descarga -->
+    <div class="download-links">
+      <h3>Descargar la App</h3>
+<a href="https://play.google.com/store" target="_blank">
+  <img src="imagen/store.png" alt="Google Play" style="width: 120px; height: auto; margin-right: 10px;">
+</a>
+<a href="https://apps.apple.com" target="_blank">
+  <img src="imagen/store.png" alt="App Store" style="width: 120px; height: auto;">
+</a>
+    </div>
+  </div>
+</footer>
+  <nav class="navbar">
+    <a data-section="eventos">Eventos</a>
+    <a data-section="noticias">Noticias</a>
+    <a data-section="convocatorias">Convocatorias</a>
+    <a data-section="datos">Datos</a>
+  </nav>
+  <script src="js/app.js"></script>
+</body>
+</html>
